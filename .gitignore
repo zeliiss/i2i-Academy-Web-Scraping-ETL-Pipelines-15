@@ -1,0 +1,17 @@
+# Virtual Environments (Sanal Ortamlar)
+venv/
+env/
+
+
+.env
+
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.vscode/
+.idea/
+
+# Logs 
+*.log
