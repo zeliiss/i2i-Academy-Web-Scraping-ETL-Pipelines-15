@@ -2,14 +2,14 @@ version: '3.8'
 
 services:
   postgres_db:
-    image: postgres:15-alpine # Alpine sürümü seçtik çünkü boyutu çok küçüktür ve hızlı başlar.
+    image: postgres:15-alpine 
     container_name: etl_postgres
     environment:
       POSTGRES_USER: admin           # Veritabanı kullanıcı adı
       POSTGRES_PASSWORD: password123 # Veritabanı şifresi
       POSTGRES_DB: book_catalog      # Oluşacak default veritabanı
     ports:
-      - "5432:5432" # Sol taraf: Senin bilgisayarın, Sağ taraf: Docker içi port
+      - "5432:5432" 
     volumes:
       - pgdata:/var/lib/postgresql/data # Container silinse bile verilerin kaybolmaması için kalıcılık (persistence) sağlar.
 
